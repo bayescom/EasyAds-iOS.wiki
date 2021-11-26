@@ -1,4 +1,4 @@
-* [**倍业广告解决方案**](bayescom/bayescom.md)
+* [**倍业广告解决方案**](./_docs/ads/splash_ad.md)
    * [SDK对接方式](bayescom/sdk/sdk_introduction.md)
         * [Android SDK 对接](bayescom/sdk/sdk_doc_android.md)
         * [iOS SDK 对接](bayescom/sdk/sdk_doc_ios.md)
