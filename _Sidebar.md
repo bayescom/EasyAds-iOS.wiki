@@ -1,5 +1,5 @@
 * **EasyAdsSDK对接文档-IOS**
-   * [基础概念**(必看)**](./_docs/ads/basics.md)
+   * [基础概念**(必看)**](https://github.com/bayescom/EasyAds-iOS/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5)
    * [为何选择EasyAdsSDK](https://github.com/bayescom/EasyAds-iOS/wiki/%E4%B8%BA%E4%BD%95%E9%80%89%E6%8B%A9EasyAdsSDK)
    * [EasyAdsSDK各渠道广告位支持情况]()
    * [开始集成](bayescom/sdk/start.md)
