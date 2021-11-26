@@ -1,1 +1,1 @@
-Welcome to the EasyAds-iOS wiki!
+欢迎大家使用EasyAdsSDK, EasyAdsSDK旨在帮助一些中小型App开发团队快速而高效的集成市面上主流的广告SDK, 使其快速拥有流量变现的能力, 如果大家有什么好的建议和需求,请issue我们, 我们会随时跟踪并给出答复
