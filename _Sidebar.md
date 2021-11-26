@@ -1,15 +1,36 @@
 * **EasyAdsSDK对接文档-IOS**
-   * [SDK对接方式](bayescom/sdk/sdk_introduction.md)
-        * [Android SDK 对接](bayescom/sdk/sdk_doc_android.md)
-        * [iOS SDK 对接](bayescom/sdk/sdk_doc_ios.md)
-        * [常见问题 FAQ](bayescom/sdk/sdk_faq.md)
-        * [更新日志](bayescom/sdk/sdk_doc_changelog.md)
-   *  API对接方式
-        * [API 对接文档](bayescom/api/raddus_api.md)
-        * [验收要点](bayescom/api/media_standard_2_0.md)
-        * [API3.0接入参考代码Andriod](bayescom/api/api3_0_demo_code_android.md)
-        * [API3.0接入参考代码IOS](bayescom/api/api3_0_demo_code_ios.md)
-        * [Deeplink实现](bayescom/api/deeplink_doc_1_0.md)
-        * [开屏实现](bayescom/api/splash_demo_code.md)
-        * [开屏非全屏点击方案](bayescom/api/splash_click_demo.md)
-        * [更新日志](bayescom/api/important_doc_changelog.md)
+   * [基础概念](bayescom/sdk/sdk_introduction.md)
+        * 聚合SDK概念解释
+        * 渠道
+        * 媒体
+   *  [为何选择EasyAdsSDK](bayescom/sdk/select.md)
+        * 1. 广告资源丰富, 填充率高
+        * 2. 集成简单, 开发成本低
+        * 3. 支持流量分组
+        * 4. 完全开源, 可拓展性强
+        * 5. 免费, 安全
+   *  [EasyAdsSDK各渠道广告位支持情况](bayescom/sdk/prepare.md)
+   *  [开始集成]((bayescom/sdk/start.md))
+        * 开发环境
+        * 准备工作
+   *  接入代码
+        * SDK全局配置
+        * 各广告位使用示例
+            * [开屏广告位(Splash)](./_docs/ads/splash_ad.md)
+            * [横幅广告位(Banner)](./_docs/ads/banner_ad.md)
+            * [插屏广告位（Interstitial)](./_docs/ads/Interstitial_ad.md)
+            * [激励视频(RewardVideo)](./_docs/ads/reward_video_ad.md)
+            * [原生模板信息流广告位(NativeExpress)](./_docs/ads/native_express_ad.md)
+            * [全屏视频视频(FullScreenVideo)](./_docs/ads/full_screen_ad.md)
+    *   [广告位初始化设置](bayescom/sdk/prepare.md)
+        * json格式示例
+        * json各字段的含义
+        * json文件转成NSDictionary的示例代码
+
+
+
+
+
+
+
+
