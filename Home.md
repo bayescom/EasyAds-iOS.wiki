@@ -2,6 +2,6 @@
 
 EasyAdsSDK 技术交流QQ群:913237929
 
-[开启App赚钱之路](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3)
+简单聚合 急速变现,[开启App赚钱之路](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3)
 
 
