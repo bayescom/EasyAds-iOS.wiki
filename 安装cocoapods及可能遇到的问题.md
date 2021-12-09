@@ -123,4 +123,4 @@ git lfs version
 
 在Target->Build Settings -> Other Linker Flags中添加-ObjC, 字母o和c大写。
 
-![1DFAFEBE-74DC-44D4-BFCC-EF0E194C5D45](./imgs/1DFAFEBE-74DC-44D4-BFCC-EF0E194C5D45.png)
+![1DFAFEBE-74DC-44D4-BFCC-EF0E194C5D45](/_docs/imgs/1DFAFEBE-74DC-44D4-BFCC-EF0E194C5D45.png)
