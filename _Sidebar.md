@@ -7,7 +7,7 @@
    * 接入代码(参考demo)
         * SDK全局配置
         * 各广告位使用示例
-            * [开屏广告位(Splash)]()
+            * [开屏广告位(Splash)](https://github.com/bayescom/EasyAds-iOS/blob/develop/_docs/ads/splash_ad.md)
             * [横幅广告位(Banner)]()
             * [插屏广告位（Interstitial)]()
             * [激励视频(RewardVideo)]()
