@@ -58,6 +58,8 @@ EasyAdsSDK内部没有任何的接口上报, 不获取开发者及用户的任�
 
 ### 准备工作
 
+- [安装cocoapods及可能遇见的问题(cocoapods)](./_docs/ads/cocoapods.md)
+
 - 将各个渠道的 SKAdNetwork ID 添加到 info.plist 中，以保证 SKAdNetwork 的正确运行
 
  ```
@@ -93,8 +95,6 @@ EasyAdsSDK内部没有任何的接口上报, 不获取开发者及用户的任�
 
 
 - **调试阶段尽量中真机**, 以便获取idfa, 如果获取不到idfa, 则需要打开idfa开关</br>iphone 打开idfa 开关的的过程:设置 -> 隐私 -> 跟踪 -> 允许App请求跟踪
-
-- [安装cocoapods及可能遇见的问题(cocoapods)](./_docs/ads/cocoapods.md)
 
 - Podfile内容如下, 如果您已经集成了EasyAdsSDK, 并且想对某个渠道, 进行单独升级, 升级方法如下
 
