@@ -58,7 +58,7 @@ EasyAdsSDK内部没有任何的接口上报, 不获取开发者及用户的任�
 
 ### 准备工作
 
-- [安装cocoapods及可能遇见的问题(cocoapods)](./_docs/ads/cocoapods.md)
+- [安装cocoapods及可能遇见的问题(cocoapods)](https://github.com/bayescom/EasyAds-iOS/wiki/%E5%AE%89%E8%A3%85cocoapods%E5%8F%8A%E5%8F%AF%E8%83%BD%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98)
 
 - 将各个渠道的 SKAdNetwork ID 添加到 info.plist 中，以保证 SKAdNetwork 的正确运行
 
