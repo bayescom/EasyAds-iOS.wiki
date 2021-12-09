@@ -13,10 +13,10 @@
             * [激励视频(RewardVideo)](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#easyadssdk%E6%94%AF%E6%8C%81%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%E7%9A%84%E5%B9%BF%E5%91%8A%E4%BD%8D%E7%B1%BB%E5%9E%8B%E4%B8%BA)
             * [原生模板信息流广告位(NativeExpress)](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#easyadssdk%E6%94%AF%E6%8C%81%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%E7%9A%84%E5%B9%BF%E5%91%8A%E4%BD%8D%E7%B1%BB%E5%9E%8B%E4%B8%BA)
             * [全屏视频视频(FullScreenVideo)](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#easyadssdk%E6%94%AF%E6%8C%81%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%E7%9A%84%E5%B9%BF%E5%91%8A%E4%BD%8D%E7%B1%BB%E5%9E%8B%E4%B8%BA)
-    *   [广告位初始化设置]()
-        * [json格式示例]()
-        * [json各字段的含义]()
-        * [json文件转成NSDictionary的示例代码]()
+    *   [广告位初始化json设置](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#%E5%B9%BF%E5%91%8A%E4%BD%8D%E5%88%9D%E5%A7%8B%E5%8C%96json%E8%AE%BE%E7%BD%AE)
+        * [json格式示例](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#json%E6%A0%BC%E5%BC%8F%E7%A4%BA%E4%BE%8B)
+        * [json各字段的含义](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#json%E5%90%84%E5%AD%97%E6%AE%B5%E7%9A%84%E5%90%AB%E4%B9%89)
+        * [json文件转成NSDictionary的示例代码](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#json%E6%96%87%E4%BB%B6%E8%BD%AC%E6%88%90nsdictionary%E7%9A%84%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81)
 
 
 
