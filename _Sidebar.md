@@ -1,6 +1,6 @@
 * [EasyAdsSDK对接文档-IOS](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#easyadssdk%E5%AF%B9%E6%8E%A5%E6%96%87%E6%A1%A3-ios)
    * [基础概念(必看)](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5)
-   * [为何选择EasyAdsSDK](https://github.com/bayescom/EasyAds-iOS/wiki/%E4%B8%BA%E4%BD%95%E9%80%89%E6%8B%A9EasyAdsSDK)
+   * [为何选择EasyAdsSDK](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3#%E4%B8%BA%E4%BD%95%E9%80%89%E6%8B%A9easyadssdk)
    * [EasyAdsSDK各渠道广告位支持情况](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAdsSDK%E5%90%84%E6%B8%A0%E9%81%93%E5%B9%BF%E5%91%8A%E4%BD%8D%E6%94%AF%E6%8C%81%E6%83%85%E5%86%B5)
    * [开始集成](https://github.com/bayescom/EasyAds-iOS/wiki/%E5%BC%80%E5%A7%8B%E9%9B%86%E6%88%90)
         * [安装cocoapods及可能遇见的问题](https://github.com/bayescom/EasyAds-iOS/wiki/%E5%AE%89%E8%A3%85cocoapods%E5%8F%8A%E5%8F%AF%E8%83%BD%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98)
