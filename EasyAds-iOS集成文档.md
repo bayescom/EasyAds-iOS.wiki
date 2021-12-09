@@ -125,7 +125,7 @@ target 'EasyAdsSDK_Example' do
 
 # 如果想单独升级快手 则需要指明升级的版本号 例如:
 # pod 'BaiduMobAdSDK', '~> 4.771'
-  终端里执行 pod update KSAdSDK
+  终端里执行 pod update BaiduMobAdSDK
 
 end
 
