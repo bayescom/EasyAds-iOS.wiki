@@ -1,1 +1,5 @@
-欢迎大家使用EasyAdsSDK, EasyAdsSDK旨在帮助一些中小型App开发团队快速而高效的集成市面上主流的广告SDK, 使其快速拥有流量变现的能力, 如果大家有什么好的建议和需求,请issue我们, 我们会随时跟踪并给出答复
+欢迎大家使用EasyAdsSDK, EasyAdsSDK旨在帮助一些中小型App开发团队快速而高效的集成市面上主流的广告SDK, 使其快速拥有流量变现的能力<br><br>EasyAdsSDK完全免费开源,并长期维护<br><br>如果大家有什么好的建议和需求,请issue我们, 我们会随时跟踪并给出答复
+
+[开启App赚钱之路](https://github.com/bayescom/EasyAds-iOS/wiki/EasyAds-iOS%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3)
+
+EasyAdsSDK 技术交流QQ群:913237929
