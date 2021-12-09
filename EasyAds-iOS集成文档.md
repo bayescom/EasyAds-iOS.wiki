@@ -105,7 +105,7 @@ platform :ios, '9.0'
 source 'https://github.com/CocoaPods/Specs.git'
 target 'EasyAdsSDK_Example' do
 
-  pod 'EasyAdsSDK'
+  pod 'EasyAdsSDK'     #必须添加
   pod 'EasyAdsSDK/CSJ' #如果想集成穿山甲,则添加 如果不需要则不添加
   pod 'EasyAdsSDK/GDT' #如果想集成广点通,则添加 如果不需要则不添加
   pod 'EasyAdsSDK/BD'  #如果想集成广点通,则添加 如果不需要则不添加
@@ -147,12 +147,12 @@ end
 
 ### EasyAdsSDK支持统一管理的广告位类型为：
 
-- [开屏广告位(Splash)](./_docs/ads/splash_ad.md)
-- [横幅广告位(Banner)](./_docs/ads/banner_ad.md)
-- [插屏广告位（Interstitial)](./_docs/ads/Interstitial_ad.md)
-- [激励视频(RewardVideo)](./_docs/ads/reward_video_ad.md)
-- [原生模板信息流广告位(NativeExpress)](./_docs/ads/native_express_ad.md)
-- [全屏视频视频(FullScreenVideo)](./_docs/ads/full_screen_ad.md)
+- [开屏广告位(Splash)](https://github.com/bayescom/EasyAds-iOS/wiki/%E5%BC%80%E5%B1%8F%E5%B9%BF%E5%91%8A%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81(Splash))
+- [横幅广告位(Banner)](https://github.com/bayescom/EasyAds-iOS/wiki/%E6%A8%AA%E5%B9%85%E5%B9%BF%E5%91%8A%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81(Banner))
+- [插屏广告位（Interstitial)](https://github.com/bayescom/EasyAds-iOS/wiki/%E6%8F%92%E5%B1%8F%E5%B9%BF%E5%91%8A%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81(Interstitial))
+- [激励视频(RewardVideo)](https://github.com/bayescom/EasyAds-iOS/wiki/%E6%BF%80%E5%8A%B1%E8%A7%86%E9%A2%91%E5%B9%BF%E5%91%8A%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81(RewardVideo))
+- [原生模板信息流广告位(NativeExpress)](https://github.com/bayescom/EasyAds-iOS/wiki/%E4%BF%A1%E6%81%AF%E6%B5%81%E5%B9%BF%E5%91%8A%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81(NativeExpress))
+- [全屏视频视频(FullScreenVideo)](https://github.com/bayescom/EasyAds-iOS/wiki/%E5%85%A8%E5%B1%8F%E8%A7%86%E9%A2%91%E5%B9%BF%E5%91%8A%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81(FullScreenVideo))
 
 
 
