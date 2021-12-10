@@ -117,10 +117,10 @@ git lfs version
 
 苹果公司在iOS9中升级了应用网络通信安全策略，默认推荐开发者使用HTTPS协议来进行网络通信，并限制HTTP协议的请求，sdk需要app支持http请求：
 
-![902CA139-0E5F-4165-BF3F-4B3E74404EF3](../imgs/902CA139-0E5F-4165-BF3F-4B3E74404EF3.png)
+![902CA139-0E5F-4165-BF3F-4B3E74404EF3](https://github.com/bayescom/EasyAds-iOS/blob/develop/_docs/imgs/902CA139-0E5F-4165-BF3F-4B3E74404EF3.png)
 
 #### Step 7 链接设置(必须)
 
 在Target->Build Settings -> Other Linker Flags中添加-ObjC, 字母o和c大写。
 
-![1DFAFEBE-74DC-44D4-BFCC-EF0E194C5D45](/_docs/imgs/1DFAFEBE-74DC-44D4-BFCC-EF0E194C5D45.png)
+![1DFAFEBE-74DC-44D4-BFCC-EF0E194C5D45](https://github.com/bayescom/EasyAds-iOS/blob/develop/_docs/imgs/1DFAFEBE-74DC-44D4-BFCC-EF0E194C5D45.png)
