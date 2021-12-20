@@ -1,5 +1,10 @@
 # EasyAdsSDK
 
+
+[![Version](https://img.shields.io/cocoapods/v/EasyAdsSDK.svg?style=flat)](https://cocoapods.org/pods/EasyAdsSDK)
+[![License](https://img.shields.io/cocoapods/l/EasyAdsSDK.svg?style=flat)](https://cocoapods.org/pods/EasyAdsSDK)
+[![Platform](https://img.shields.io/cocoapods/p/EasyAdsSDK.svg?style=flat)](https://cocoapods.org/pods/EasyAdsSDK)
+
 # EasyAdsSDK对接文档-IOS
 
 ## 基础概念
